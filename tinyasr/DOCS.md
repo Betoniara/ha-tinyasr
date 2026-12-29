@@ -24,7 +24,3 @@ Zmiana opcji działa po restarcie dodatku. Czas każdego rozpoznania jest w logu
 
 - Tylko procesory Intel i AMD 64-bit (`amd64`).
 - Wyoming nie ma hasła ani szyfrowania. Port 10300 na hoście jest wyłączony; nie wystawiaj go do internetu.
-
-## Autor
-
-Autor dodatku: **WERA.IT**, repozytorium: [github.com/Betoniara/ha-tinyasr](https://github.com/Betoniara/ha-tinyasr).
