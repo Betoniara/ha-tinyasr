@@ -1,0 +1,18 @@
+configuration:
+  language:
+    name: Default language
+    description: Used when the assistant names none.
+  threads:
+    name: CPU threads
+    description: CPU cores used for recognition; at most the number the machine has.
+  beam:
+    name: Accuracy (beam)
+    description: 1 is fastest, 4 most accurate.
+  phrases:
+    name: Phrases to favour
+    description: Device, room and scene names that are misheard. Keep the list short.
+  debug:
+    name: Debug
+    description: Log what was said.
+network:
+  10300/tcp: Wyoming port on the host (usually not needed)

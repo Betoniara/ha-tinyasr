@@ -1,0 +1,32 @@
+name: TinyASR (WERA)
+version: "1.0.0"
+slug: tinyasr
+description: Polskie rozpoznawanie mowy offline dla asystenta głosowego (Wyoming)
+url: https://github.com/Betoniara/ha-tinyasr
+arch:
+  - amd64
+init: false
+boot: auto
+startup: services
+discovery:
+  - wyoming
+# Home Assistant łączy się z dodatkiem w sieci wewnętrznej, port na hoście zostaje wyłączony.
+ports:
+  10300/tcp: null
+options:
+  language: pl
+  threads: 4
+  beam: 4
+  phrases:
+    - włącz
+    - wyłącz
+    - sypialni
+    - Igor
+  debug: false
+schema:
+  language: list(pl|cs|sk)
+  threads: int(1,32)
+  beam: int(1,4)
+  phrases:
+    - str
+  debug: bool

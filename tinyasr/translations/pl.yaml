@@ -1,0 +1,18 @@
+configuration:
+  language:
+    name: Język domyślny
+    description: Używany, gdy Asystent nie poda języka.
+  threads:
+    name: Wątki CPU
+    description: Ile rdzeni procesora używać przy rozpoznawaniu. Najwyżej tyle, ile ma maszyna.
+  beam:
+    name: Dokładność (beam)
+    description: 1 – najszybciej, 4 – najdokładniej.
+  phrases:
+    name: Frazy do faworyzowania
+    description: Nazwy urządzeń, pokoi i scen, które są źle rozpoznawane. Krótka lista działa najlepiej.
+  debug:
+    name: Debug
+    description: Zapisuje w logu rozpoznany tekst.
+network:
+  10300/tcp: Port Wyoming na hoście (zwykle niepotrzebny)
