@@ -1,4 +1,4 @@
-# TinyASR (WERA): dodatek Home Assistanta
+# TinyASR – dodatek Home Assistanta
 
 Polskie rozpoznawanie mowy offline dla asystenta głosowego, przez protokół Wyoming. Tylko `amd64`.
 
@@ -14,7 +14,7 @@ Opis dla użytkownika: [tinyasr/DOCS.md](tinyasr/DOCS.md).
 
 ## Instalacja lokalna
 
-Skopiuj folder `tinyasr` do `/addons/tinyasr` na Home Assistancie, w sklepie z dodatkami wybierz **Sprawdź aktualizacje** i zainstaluj **TinyASR (WERA)** z dodatków lokalnych.
+Skopiuj folder `tinyasr` do `/addons/tinyasr` na Home Assistancie, w sklepie z dodatkami wybierz **Sprawdź aktualizacje** i zainstaluj **TinyASR** z dodatków lokalnych.
 
 ## Nowa wersja
 

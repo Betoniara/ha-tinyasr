@@ -1,4 +1,4 @@
-# TinyASR (WERA)
+# TinyASR
 
 Rozpoznawanie mowy po polsku (także czeski i słowacki) na samym procesorze. Internet jest potrzebny tylko przy budowaniu dodatku.
 

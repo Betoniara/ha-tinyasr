@@ -1,4 +1,4 @@
-name: TinyASR (WERA)
+name: TinyASR
 version: "1.0.0"
 slug: tinyasr
 description: Polskie rozpoznawanie mowy offline dla asystenta głosowego (Wyoming)
