@@ -25,6 +25,8 @@ Zmiana opcji działa po restarcie dodatku. Czas każdego rozpoznania jest w logu
 - Tylko procesory Intel i AMD 64-bit (`amd64`).
 - Wyoming nie ma hasła ani szyfrowania. Port 10300 na hoście jest wyłączony; nie wystawiaj go do internetu.
 
-## Pochodzenie i licencja
+## Autor, pochodzenie i licencja
+
+Autor dodatku: **WERA.IT**, repozytorium: [github.com/Betoniara/ha-tinyasr](https://github.com/Betoniara/ha-tinyasr).
 
 GPL-3.0-or-later. Serwer rozwijamy na bazie [jarekmor/TinyASR_HomeAssistant](https://github.com/jarekmor/TinyASR_HomeAssistant), opakowanie na bazie [grzestel/ha-addon-tinyasr](https://github.com/grzestel/ha-addon-tinyasr). Silnik i model: [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr). Wykrywanie mowy: Silero VAD (MIT).

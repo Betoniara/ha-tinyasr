@@ -3,6 +3,8 @@ name = "wyoming-tinyasr"
 version = "0.2.0"
 edition = "2024"
 license = "GPL-3.0-or-later"
+authors = ["WERA.IT"]
+repository = "https://github.com/Betoniara/ha-tinyasr"
 description = "TinyASR speech-to-text for Home Assistant over the Wyoming protocol"
 
 [dependencies]

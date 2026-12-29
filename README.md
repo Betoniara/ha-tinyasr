@@ -31,6 +31,8 @@ Skopiuj folder `tinyasr` do `/addons/tinyasr` na Home Assistancie, w sklepie z d
 
 Wynik wersji 1.0.0: 6,9% błędnych słów na 40 nagraniach FLEURS. Mediana czasu odpowiedzi na komendę na i5-8250U: ok. 0,4 s z AVX2, ok. 0,5 s z samym AVX (4 wątki, beam 4).
 
-## Licencja
+## Autor i licencja
+
+Autor dodatku: **WERA.IT**, repozytorium: [github.com/Betoniara/ha-tinyasr](https://github.com/Betoniara/ha-tinyasr).
 
 GPL-3.0-or-later. Pochodzenie kodu jest w [DOCS.md](tinyasr/DOCS.md).
